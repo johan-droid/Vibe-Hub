@@ -27,7 +27,7 @@
     "clsx": "^2.1.1",
     "framer-motion": "^12.38.0",
     "idb-keyval": "^6.2.2",
-    "isomorphic-git": "^1.37.5",
+    "isomorphic-git": "^1.38.7",
     "lucide-react": "^0.400.0",
     "monaco-editor": "^0.55.1",
     "react": "^19.2.5",
